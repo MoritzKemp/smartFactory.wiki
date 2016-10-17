@@ -7,7 +7,7 @@
 
 ## Q: What and how should be communicated?
 
-The agents should communicate their actual state and their plan to near agents and a failure state.
+The agents should communicate their actual internal state and their actual plan to near agents and inform them about environment changes. For example if one of the machines is not working anymore and it is not possible to go on with the work each agent should be informed about that to be able to go into a failure state and wait until the problem is fixed by other agents which are capable of fixing the problem.
 
 ## Q: How to represent Actions, Communication of Agents, States and so on?
 
