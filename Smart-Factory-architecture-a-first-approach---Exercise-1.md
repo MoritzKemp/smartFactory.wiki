@@ -22,5 +22,8 @@
 | Cooperation  | Pros | Cons |
 | ------------- |:-------------:|-------------:| 
 ||a system with much sensefull cooperation between agents can optimize shared tasks and goals   | permanent cooperation between agents can be time consuming and too complex for static environments or systems with the possibility to access the complete environment most of the time
-||sometimes information about the environment is only accessible from agents in a certain radius (direct contact, sensors) which can make it impossible to design a global master scheduler agent|  
+||sometimes information about the environment is only accessible from agents in a certain radius (direct contact, sensors) which can make it impossible to design a global master scheduler agent| without any coordinator agent it is more difficult to create a coherent total behaviour of the system  
 ||      |
+
+
+Looking at
