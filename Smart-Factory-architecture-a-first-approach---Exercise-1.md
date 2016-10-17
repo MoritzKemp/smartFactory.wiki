@@ -12,7 +12,7 @@ The agents should communicate their actual state and their plan to near agents a
 ## Q: How to represent Actions, Communication of Agents, States and so on?
 
 ### Actions
-### Simple Agents
+
 For purely reactive agents the actions can be represented as a function which takes the actual environment state as a parameter to execute a certain task, which is static. An example implementation for such a reactive system is a lookup table.
 
 For more complex agents you do need a set of perception which can be in theory all environment states which occurred from starting to run the system until the actual environment state. The action of such an agent is then represented as a resulting action of the actual internal state of the agent and all environment states. For example if the original plan is to drive through coordinates 5,5 and it happened the last 5 times that there was a crash when driving through that coordinate then the agent could react on that and replan his original schedule and take another route.
@@ -29,6 +29,16 @@ Action3: StockIsEmptyFillUpSent->monitorStock
 
     action(e) = requestFillUpStock if e = StockIsEmptyNoFillUpRequested
                 monitorStock otherwise
+
+### Communication
+
+Communication can for example be represented by three different types of messages, which is the way it is done in the programming language "AgentO". In that programming language you have requests, unrequests and inform messages. You can see that the agents are designed not to force another agent to do an action but to negoitiate by simply asking another agent to do something or just for cooperating to fullfill a shared task whereas an unrequest can make another agent stopping an action when he beliefs that it does make sense for archieving the shared goal. Inform message are just updates for the actual environment.
+
+In an object-oriented system. A design approach would not be to invoke a function from another class representing an agent but to send a request to the class to do something. The other agent then can decline the request if it doesn't correlate with its self interests and beliefs.
+
+### States
+
+
 
 ## Q: Coordination vs. Cooperation?
 
