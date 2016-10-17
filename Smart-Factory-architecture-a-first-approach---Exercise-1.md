@@ -2,7 +2,7 @@
 
 ## Q: How to decompose the "smart factory" into agents?
 
-A First example can be seen as a min map in the following link: [[Agents Architecture Link|https://github.com/MoritzKemp/smartFactory/blob/master/documentation/architecture/Images/Agents.pdf]]
+A First example can be seen as a mind map in the following link: [[Agents Architecture Link|https://github.com/MoritzKemp/smartFactory/blob/master/documentation/architecture/Images/Agents.pdf]]
 
 In general to the obvious agents, you can add an agent which can schedule the robots and has complete information about the environment to relieve the robot agents. The robot agents itself can be specialized to be more effective and to avoid collisions. One robot can handle a force fitting machine and another can move the items to the delivery system for example. To go more into detail with the product itself you can add an Order Agent in addition to the customer agent which can keep track of the orders and schedule the orders itself or even decline orders which are not valid, to know which items has to be produced first. Such an agent could have a priorization system depending on money paid or time it will take to produce the complete order and so on. The robot scheduler agent can then assing the orders to the robots.
 
