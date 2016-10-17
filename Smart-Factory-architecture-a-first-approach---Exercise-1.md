@@ -38,7 +38,11 @@ In an object-oriented system. A design approach would not be to invoke a functio
 
 ### States
 
+States are needed for the actual internal state of an agent and for the environment it perceives and is usually implemented as a state in a (DFA) deterministic finite automaton being restricted in transitioning only to valid states.
 
+In the smart factory application you can have following internal states for the robot.
+
+    States{Idle, FailureState, MoveToAssemblyAidTray, PickUpAssemblyAidTray, PickedUpAssemblyAidTraySuccessfully, PickUpAssemblyAidTrayFailed,  CollectAssemblyAidTray, CollectedAssemblyAidTraySuccessfully, CollectAssemblyAidTrayfailed, MoveToStock, CollectBearing, CollectedBearingSuccessfully, CollectBearingFailed, MoveToForceFittingMachine, AssembleBearing, AssembledBearingSuccessfully, AssembleBearingFailed, MovesToDeliverySystem, DeliverBearing, DeliveredBearingSuccessfully, DeliverBearingFailed}
 
 ## Q: Coordination vs. Cooperation?
 
