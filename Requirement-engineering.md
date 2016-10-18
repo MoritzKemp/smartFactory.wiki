@@ -74,9 +74,6 @@ a camera to check the quality of the cover plates.
 * Quality control camera: part of the conveyor belt. Responsible for 
 quality checks on cover plates.
 ``More questions raised``
-* Central Factory Hub: a central scheduling system for assigning tasks to and 
-receiving reports from robots as well as tracking the production process and scoring
-of teams.
 
 
 ### Conclusion
@@ -88,7 +85,37 @@ of teams.
 * Central factory hub may be an agent because it reacts on different situations and 
 could be designed as an autonomous object with own goals.
 
-## Robot specification
+## Tasks robots have to perform
+
+### Prepare Assembly Aid Tray for Force Fitting
+The robots task is to collect bearing boxes from stock and insert them into specialized 
+aid trays. Once the assembly aid tray is filled with the bearing boxes these aid trays
+are loaded to a force fitting machine, where bearings are force fitted into bearing boxes.
+After the bearing boxes of the assembly aid tray are force fitted, the robots needs to do a
+final examination before delivering the final product. By scanning the identifiers as part
+of the tasks, the robot ensures tracking of the production process and the parts belonging 
+to a particular product itself. 
+
+### Plate Drilling
+The cover plate of the bearing box has eight holes for connecting the motor with the bearing box
+and the four central holes needed to have a cone sink. There are two possible defects of a cover plate 
+which need to be accommodated in this task.
+The first case is where the supplier forgot to drill one of the cone sinks which results in a faulty 
+cover plate. The faulty cover plate can be corrected by drilling the cone sink with the drilling machine available 
+in the factory. The second case is where the cover plate is unusable and needs to be returned to the supplier
+for replacement.
+The robot has to pick up the incoming cover plates and process cover plate based on its type accordingly.
+The robot performs the task with two networked devices in the factory. The first networked device is the triggered
+conveyor belt or TCB which is a composite if the quality control camera and the conveyor belt. The TCB
+is responsible for delivering the cover plate and detecting the type of the cover plate being delivered. The 
+second device is the drilling machine which is operated by the robot to drill a cone sink to the faulty 
+cover plate.
+
+### Fill a Box with Parts for Manual Assembly
+The robot must compose boxes with part for the manual, final assembly of the drive axle.
+The boxes have not special subdivisions; they only can have a foam material at the bottom 
+to guarantee safe transport. Therefore, the robot has to plan the order of collecting the parts to arrange
+the next to each other.
 
 ## Literature
 [RoCKIn@Work rulebook](http://www.rockinrobotchallenge.eu/rockin_d2.1.6.pdf)
