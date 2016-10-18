@@ -1,6 +1,13 @@
 ## User story of RoCKIn@Work
-
-### Goal
+There is a factory trying to optimize his production process to meet the increasing demands
+of their customers. The factory is specialized in production of small- to medium-sized lots of 
+mechanical parts and assembled mechatronic products. Furthermore, the production line integrates incoming
+shipments of damaged or unwanted products and raw material. The factories operation is dynamic; each customer 
+order is unique.
+The factory plans to utilize mobile robots to assist workers in complex tasks such as assembly processes,
+quality control, order handling and logistics.  They operate machines, transport items and assist workers 
+in manual operations. This connection of human and mobile robot assistants optimizes the whole production 
+by combining human versatility and robotic accuracy and reliability.
 
 ## Environment description
 Environment specifications described in the  RoCKIn@Work rulebook.
@@ -75,16 +82,6 @@ a camera to check the quality of the cover plates.
 quality checks on cover plates.
 ``More questions raised``
 
-
-### Conclusion
-
-* robots are confronted with static, but unknown envoronemnt.
-* moving robots necessary for transport
-* communication between objects and robots necessary
-* Force fitting machine/drilling machine/conveyor belt always perform request, thus no agents
-* Central factory hub may be an agent because it reacts on different situations and 
-could be designed as an autonomous object with own goals.
-
 ## Tasks robots have to perform
 
 ### Prepare Assembly Aid Tray for Force Fitting
@@ -116,6 +113,18 @@ The robot must compose boxes with part for the manual, final assembly of the dri
 The boxes have not special subdivisions; they only can have a foam material at the bottom 
 to guarantee safe transport. Therefore, the robot has to plan the order of collecting the parts to arrange
 the next to each other.
+
+## Conclusion
+
+* robots are confronted with static, (?but unknown?) environment.
+* moving robots necessary for transport
+* communication between some objects (drilling machine ...) and robots necessary
+* Force fitting machine/drilling machine/conveyor belt always perform request, thus no agents
+* Central factory hub may be an agent because it reacts on different situations and 
+could be designed as an autonomous object with own goals.
+* no autonomous decisions about production process
+* autonomous decision only if unexpected failure occurs?
+ 
 
 ## Literature
 [RoCKIn@Work rulebook](http://www.rockinrobotchallenge.eu/rockin_d2.1.6.pdf)
