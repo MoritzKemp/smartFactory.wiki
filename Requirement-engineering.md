@@ -74,6 +74,10 @@ a camera to check the quality of the cover plates.
 * Quality control camera: part of the conveyor belt. Responsible for 
 quality checks on cover plates.
 ``More questions raised``
+* Central Factory Hub: a central scheduling system for assigning tasks to and 
+receiving reports from robots as well as tracking the production process and scoring
+of teams.
+
 
 ### Conclusion
 
@@ -83,3 +87,6 @@ quality checks on cover plates.
 * Force fitting machine/drilling machine/conveyor belt always perform request, thus no agents
 
 ## Robot specification
+
+## Literature
+[RoCKIn@Work rulebook](http://www.rockinrobotchallenge.eu/rockin_d2.1.6.pdf)
