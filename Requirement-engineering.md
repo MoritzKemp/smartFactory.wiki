@@ -85,6 +85,8 @@ of teams.
 * moving robots necessary for transport
 * communication between objects and robots necessary
 * Force fitting machine/drilling machine/conveyor belt always perform request, thus no agents
+* Central factory hub may be an agent because it reacts on different situations and 
+could be designed as an autonomous object with own goals.
 
 ## Robot specification
 
