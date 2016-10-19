@@ -23,6 +23,10 @@
 * transport force fitted bearing and bearing box to delivery box
 * transport bearing box to delivery box
 
+### Possible complex decisions
+* processing of orders aren't necessary sequentially, more optimizing 
+
 ### Possible failures
 * robot failure
 * miss-information
+* customer rejects order
