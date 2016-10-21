@@ -30,3 +30,9 @@
 * robot failure
 * miss-information
 * customer rejects order
+
+## Activities necessary for product engineering 
+[[https://github.com/MoritzKemp/smartFactory/blob/master/documentation/requirements/processes.png]]
+
+## Factory environment and transport routes
+[[https://github.com/MoritzKemp/smartFactory/blob/master/documentation/requirements/smartFactoryEnv.png]]
