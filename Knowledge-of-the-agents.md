@@ -13,4 +13,26 @@ the knowledge of agents:
 * Belief-Desire-Intention (BDI) architecture
 * layer architecture
 
-## Choice for this use case: BDI
+## For current use case
+
+### Logical representation
+More a theoretical concept than for
+practical usage. Too complex and slow.
+
+### Purely Reactive Architecture
+Most sufficient for simple use cases and for fast
+changing environments. Not suitable for complex 
+goals and agent organisations.
+ 
+### Layer architecture
+Nice modelling of goals, especially if there
+is a hierarchy where one goal needs to be achieved
+first to achieve an overall goal. High complexity if
+there too many goals because choosing the right
+priority isn't easy.
+
+### BDI architecture
+More complex decision process, but provides a good theoretical 
+framework to model beliefs, desires and intentions. There
+are several practical implementations of this architecture like
+PRS and JASON. 
