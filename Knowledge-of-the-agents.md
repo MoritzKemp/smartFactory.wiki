@@ -48,9 +48,15 @@ PRS and JASON.
 * position of all machines/workplaces
 
 ### Desires
-* Deliver "force fitted  bearing"
-* Deliver "only bearing box"
+* Deliver force fitted  bearing
+* Deliver only bearing box
 
 ### Intentions
 * Plan 1: Deliver force fitted bearing
     * Plan 1.1: Collect components
+    * Plan 1.2: Fit bearing and bearing box into assembly aid tray
+    * Plan 1.3: Force fit bearing and bearing box
+    * Plan 1.4: Put force fitted bearing box into delivery box
+* Plan 2: Deliver bearing box
+    * Plan 2.1: Get bearing box from inventory
+    * Plan 2.2: Put bearing box into delivery box
