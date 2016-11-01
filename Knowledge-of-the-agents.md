@@ -36,4 +36,21 @@ TODO
 More complex decision process, but provides a good theoretical 
 framework to model beliefs, desires and intentions. There
 are several practical implementations of this architecture like
-PRS and JASON. 
+PRS and JASON.
+
+## Implementation as BDI-Agents
+
+### Beliefs
+* own position as numerical coordinates
+* current order placement
+* activity of all other agents
+* position of all other agents
+* position of all machines/workplaces
+
+### Desires
+* Deliver "force fitted  bearing"
+* Deliver "only bearing box"
+
+### Intentions
+* Plan 1: Deliver force fitted bearing
+    * Plan 1.1: Collect components
