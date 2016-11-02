@@ -37,26 +37,27 @@ More complex decision process, but provides a good theoretical
 framework to model beliefs, desires and intentions. There
 are several practical implementations of this architecture like
 PRS and JASON.
-
+__
 ## Implementation as BDI-Agents
 
 ### Beliefs
-* own position as numerical coordinates
-* current order placement
-* activity of all other agents
-* position of all other agents
-* position of all machines/workplaces
+Beliefs
+* own position as numerical coordinates _pos(self, x-Cord, y-Cord)_
+* position of all other agents _pos(agentName, x-Cord, y-Cord)_
+* position of all machines/workplaces _pos(machine, x-Cord, y-Cord)_
+* current order placement _order(...)_
+* activity of all other agents _activity()_ 
 
-### Desires
+Sources of beliefs
+* other agents trough communications _source(agentName)_
+* sensing _source(percept)_
+* customer _source(customer)_
+
+Initial belief base:
+_pos(self, 0, 0)[source(self)]_
+
+### Desires / Goals
 * Deliver force fitted  bearing
 * Deliver only bearing box
 
-### Intentions
-* Plan 1: Deliver force fitted bearing
-    * Plan 1.1: Collect components
-    * Plan 1.2: Fit bearing and bearing box into assembly aid tray
-    * Plan 1.3: Force fit bearing and bearing box
-    * Plan 1.4: Put force fitted bearing box into delivery box
-* Plan 2: Deliver bearing box
-    * Plan 2.1: Get bearing box from inventory
-    * Plan 2.2: Put bearing box into delivery box
+### Intentions / Plans
