@@ -43,13 +43,13 @@ __
 ### Beliefs
 Beliefs
 * own position as numerical coordinates _pos(self, x-Cord, y-Cord)_
-* position of all other agents _pos(agentName, x-Cord, y-Cord)_
-* position of all machines/workplaces _pos(machine, x-Cord, y-Cord)_
-* current order placement _order(...)_
-* activity of all other agents _activity()_ 
+* position of all other agents _pos(agent_name, x-Cord, y-Cord)_
+* position of all machines/workplaces _pos(machine_name, x-Cord, y-Cord)_
+* current order placement _order(force_fitted_bearing)_ or _order(bearing_box)_
+* activity of all other agents _activity(agent_name, activity)_ 
 
 Sources of beliefs
-* other agents trough communications _source(agentName)_
+* other agents trough communications _source(agent_name)_
 * sensing _source(percept)_
 * customer _source(customer)_
 
